@@ -1,12 +1,61 @@
-# React + Vite
+# FinTrack UI  React Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 
-Currently, two official plugins are available:
+This repository contains the frontend user interface for **FinTrack**, a modern full-stack financial tracker application. This application is built with React and Vite, and it communicates with a separate, microservices-based Java backend.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The primary goal of this UI is to provide a clean, responsive, and intuitive interface for users to manage their personal finances.
 
-## Expanding the ESLint configuration
+---
+## Screenshot
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+## Features
+
+The current implementation includes the core user authentication flow:
+-   **User Registration:** A public-facing form to create a new user account.
+-   **User Login:** A form to authenticate and receive a JSON Web Token (JWT).
+-   **JWT Authentication:** All subsequent API requests are automatically authenticated using the JWT.
+-   **Protected Routes:** Client-side routing logic that prevents unauthenticated users from accessing protected pages.
+-   **User Profile:** A protected page that fetches and displays the logged-in user's information.
+
+---
+## Technologies Used
+
+* **React:** A modern JavaScript library for building user interfaces.
+* **Vite:** A next-generation frontend tooling system for fast development and optimized builds.
+* **React Router:** For declarative, client-side routing.
+* **Axios:** A promise-based HTTP client for making API calls to the backend.
+
+---
+## Getting Started
+
+To run this project locally, you will need to have Node.js and npm installed.
+
+### Prerequisites
+
+* Node.js (LTS version recommended)
+* The [FinTrack Backend](https//github.com/your-username/fintrak) services must be running.
+
+### Installation & Usage
+
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/your-username/fintrak-ui.git](https://github.com/your-username/fintrak-ui.git)
+    cd fintrak-ui
+    ```
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+3.  **Run the development server:**
+    ```bash
+    npm run dev
+    ```
+    The application will be available at `http://localhost:5173`.
+
+---
+## API Backend
+
+This frontend application is designed to work with the **FinTrack Java Microservices Backend**. Please ensure the backend services (especially the API Gateway) are running before starting this application. The backend repository can be found here: [https://github.com/your-username/fintrak](https://github.com/your-username/fintrak)
